@@ -1,1 +1,1 @@
-# CKibetR
+# CKib
